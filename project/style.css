@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:rgb(253, 249, 249);
+}
+.card{
+    display: inline-block ;
+    /* padding: 10px; */
+    border: 15px solid rgb(253, 249, 249);;
+    border-radius: 15px;
+    margin-top:10px ;
+    margin-left: 10px;
+    cursor:pointer;
+}
+.box{
+    display: inline-block;
+}
+.image img{
+    height: 200px;
+    width:300px;
+    border-radius:8px ;
+}
+    /* for marging */
+.restaurant,.food,.place{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight:px;
+}
+.rating{
+    /* position:relative;
+    left: 180px; */
+    float: right;
+    background-color: green;
+    width: 25px;
+    padding-left:2px;
+    color: white;
+}
+.price{
+    /* position: relative;
+    left:200px; */
+    float: right;
+}
+.distance{
+    /* position: relative;
+    left: 149px; */
+    float:right;
+}
+.offer{
+    background-color:rgba(9, 21, 239, 0.755);
+    position:relative;
+    bottom:150px;
+    color: white;
+    font-size: 20px;
+}
+.card:hover{
+    background-color:white;
+    border-color:white;
+}
+.card:hover{
+    /* transform: scale(1.1); */
+}
+.card:hover{
+    transition:transform s ease, background-color 1s linear;
+}
+/* body{
+    background-color:aliceblue;
+} */
+.restaurant{
+    padding-bottom:px;
+}
+/* head portion start*/
+.first{
+    position: relative;
+    left:27px;
+}
+.head{
+    background-color: rgb(255, 255, 255);
+}
+.brand{
+    color: red;
+}
+.search,.log,.sign,.location{
+    margin-left:200px;
+}
+.searching{
+    width: 250px;
+    height: auto;
+    border: none;
+    background-color: white;
+}
+button{
+    height: 50px;
+    width: 80px;
+    font-size: 15px;
+    border: none;
+    background-color: white;
+}
+button:hover{
+    color: red;
+}
+.second{
+    position: relative;
+    left: 27px;
+    /* ye margin isliye hai ki first aur second id ke beech mai gap */
+    margin-top:50px;
+}
+/* dining section */
+.imgdining{
+    height:50px;
+    width:50px;
+    background-color:aliceblue;
+    border-radius: 10px;
+
+}
+.dine{
+    position: relative;
+    font-size: 10px;
+    color:rgb(101,96,96);
+    bottom: 10px;
+    
+}
+.dining{
+    margin-left: 0px;
+}
+/* delivery section */
+.imgdelivery{
+    height:50px;
+    width: 50px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+.delivery{
+    position: relative;
+    font-size: 10px;
+    color:rgb(101,96,96);
+    bottom: 10px;
+    
+}
+.deliver{
+    margin-left: 250px;
+}
+/* Nightlife section */
+.imgnightlife{
+    height:50px;
+    width: 50px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+.nightlife{
+    position: relative;
+    font-size: 10px;
+    color:rgb(101,96,96);
+    bottom: 10px;
+}
+.night_life{
+    margin-left:250px;
+}
+footer{
+    height:200px;
+    background-color: black;
+}
+.copy{
+    color:white;
+    
+}
+nav{
+   display: flex;
+  justify-content:left;
+  list-style: none;
+  flex-wrap: wrap;
+  gap:2rem;
+}
